@@ -1,0 +1,31 @@
+# Virtual environment
+cifar10_env/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/
+
+# Model weights
+models/
+*.pth
+*.pt
+
+# Experiment results
+runs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
